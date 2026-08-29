@@ -3,6 +3,8 @@
 A generative starfield with a noise-displaced point tube drifting through it.
 Every reload produces a different piece.
 
+**[Live demo](https://franpiaggio.github.io/galactic-core-threejs/)**
+
 Drag to orbit the camera. Press `d` to save the current frame as a PNG.
 
 ```sh
